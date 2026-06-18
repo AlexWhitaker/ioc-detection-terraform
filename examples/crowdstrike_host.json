@@ -1,0 +1,23 @@
+{
+  "service": "crowdstrike_host",
+  "source": "crowdstrike_host_api",
+  "event_type": "device_info",
+  "hostname": "Rebellion-Luke-Skywalker.local",
+  "device": {
+    "hostname": "Rebellion-Luke-Skywalker.local",
+    "last_login_user": "lskywalker",
+    "last_login_timestamp": "2025-02-11T20:00:00Z",
+    "external_ip": "203.0.113.10",
+    "local_ip": "192.168.1.100",
+    "connection_ip": "100.64.0.1",
+    "mac_address": "00-00-5e-00-53-01",
+    "serial_number": "EXAMPLE123456",
+    "os_version": "Sequoia (15)",
+    "platform_name": "Mac",
+    "system_manufacturer": "Apple Inc.",
+    "system_product_name": "Mac14,9",
+    "agent_version": "7.21.19203.0",
+    "status": "normal",
+    "provision_status": "Provisioned"
+  }
+}

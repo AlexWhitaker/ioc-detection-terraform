@@ -1,0 +1,12 @@
+{
+  "service": "crowdstrike_fdr",
+  "source": "crowdstrike",
+  "event_simpleName": "DnsRequest",
+  "DomainName": "example-malicious-domain.com",
+  "aip": "203.0.113.10",
+  "ContextBaseFileName": "safari",
+  "ContextProcessId": "1234567890",
+  "aid": "abc123def456",
+  "hostname": "Rebellion-Luke-Skywalker.local",
+  "timestamp": 1739320345867
+}

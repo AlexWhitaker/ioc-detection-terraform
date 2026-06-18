@@ -1,0 +1,11 @@
+{
+  "service": "alienvault_otx",
+  "source": "threat_intel_ingestion",
+  "indicator_type": "domain",
+  "indicator_value": "example-malicious-domain.com",
+  "feed_name": "CERT.PL list of malicious domains",
+  "feed_description": "Community-sourced malicious domain blocklist",
+  "feed_created": "2025-01-15T12:00:00Z",
+  "hostname": "otx_api",
+  "status": "info"
+}
